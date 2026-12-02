@@ -162,7 +162,6 @@ export const micro = {
   experienceLink: "See the spaces",
   loadMap: "Load the map",
   directions: "Get directions",
-  conceptFooter: "Concept by Lee Enterprises Unlimited",
   conceptPhoto: "Dish photography is AI-generated concept imagery.",
   conceptFootage: "Concept footage: replace with real drone footage before launch.",
 };
