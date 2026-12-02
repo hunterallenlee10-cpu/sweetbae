@@ -101,6 +101,13 @@ export function Footer() {
           © {new Date().getFullYear()} {business.name}. {business.street}, {business.city}, {business.region}
         </p>
         {concept && <p>{micro.conceptFooter}</p>}
+        <p>
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
+            Lee Enterprises Unlimited
+          </a>
+          .
+        </p>
       </div>
     </footer>
   );
