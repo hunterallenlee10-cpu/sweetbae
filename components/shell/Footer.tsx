@@ -103,7 +103,12 @@ export function Footer() {
         {concept && <p>{micro.conceptFooter}</p>}
         <p>
           Built and operated by{" "}
-          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
+          <a
+            href="https://leeenterprisesunlimited.com"
+            target="_blank"
+            rel="noopener"
+            style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}
+          >
             Lee Enterprises Unlimited
           </a>
           .
