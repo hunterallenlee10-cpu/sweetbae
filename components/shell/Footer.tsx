@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Logo, MagnoliaIcon } from "@/components/brand/Logo";
 import { hours, hoursTitle } from "@/content/hours";
-import { business, concept, micro, nav, social } from "@/content/site";
+import { business, micro, nav, social } from "@/content/site";
 
 export function Footer() {
   return (
@@ -100,7 +100,6 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {business.name}. {business.street}, {business.city}, {business.region}
         </p>
-        {concept && <p>{micro.conceptFooter}</p>}
         <p>
           Built and operated by{" "}
           <a
